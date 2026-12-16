@@ -9,7 +9,7 @@ import '../models/credentials.dart';
 /// Service implementing OAuth + PKCE for Claude accounts as described in ali-code.md.
 class ClaudeOAuthService {
   static const String clientId = '9d1c250a-e61b-44d9-88ed-5944d1962f5e';
-  static const String authorizeUrl = 'https://claude.com/cai/oauth/authorize';
+  static const String authorizeUrl = 'https://claude.ai/oauth/authorize';
   static const String redirectUri = 'https://platform.claude.com/oauth/code/callback';
   static const String tokenUrl = 'https://api.anthropic.com/v1/oauth/token';
   static const String profileUrl = 'https://api.anthropic.com/api/oauth/profile';
